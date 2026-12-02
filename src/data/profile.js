@@ -14,7 +14,7 @@ export const profile = {
   openToFreelance: true,
 
   resume: {
-    url: '/docs/ajh2025resume.pdf',
+    url: '/docs/austinjhunt-2026-resume.pdf',
     label: 'Résumé',
   },
 

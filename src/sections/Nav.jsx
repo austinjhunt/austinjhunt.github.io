@@ -49,7 +49,7 @@ export default function Nav() {
 
         <div className="flex items-center gap-3">
           <a
-            href="/docs/ajh2025resume.pdf"
+            href="/docs/austinjhunt-2026-resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="hidden rounded-full border border-line-strong px-4 py-1.5 font-mono text-xs text-text transition-colors hover:border-accent hover:text-accent sm:inline-block"

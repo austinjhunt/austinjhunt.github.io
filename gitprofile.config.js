@@ -620,7 +620,7 @@ const config = {
   },
 
   resume: {
-    fileUrl: "/docs/ajh2025resume.pdf", // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: "/docs/austinjhunt-2026-resume.pdf", // Empty fileUrl will hide the `Download Resume` button.
   },
   degree: {
     portfolioFileUrl: "/docs/vanderbilt/ms-portfolio.pdf",
