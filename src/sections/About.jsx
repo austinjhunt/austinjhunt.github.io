@@ -14,7 +14,7 @@ export default function About() {
             their slogan: <strong>"Never settle for less."</strong> Twenty years later, those shirts still whisper to me. Don't write your name down until you're proud of what you built.
           </p>
           <p>My dad was (and is) an electrician, a mechanic, a general jack of all trades, who told me time and again that "if it was easy, everyone would do it." That's baked into me. It's the 
-            unconscious force that raises my hand into the air in quiet rooms where no one else is volunteering for new work. Also, better to volunteer than to be voluntold.
+            unconscious force that raises my hand into the air in quiet rooms where no one else is volunteering for new work. I'd rather volunteer than to be voluntold.
           </p>
 
           <p>
